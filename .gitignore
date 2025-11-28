@@ -1,0 +1,17 @@
+# --- MAC OS ---
+.DS_Store
+
+# --- NODE JS (Backend) ---
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+.env  # IMPORTANT : Ne jamais commiter tes mots de passe !
+
+# --- FLUTTER (Mobile) ---
+mobile/.dart_tool/
+mobile/.idea/
+mobile/build/
+mobile/ios/Flutter/App.framework
+mobile/ios/Flutter/Flutter.framework
+mobile/android/local.properties
